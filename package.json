@@ -1,0 +1,12 @@
+{
+  "name": "meshy-batch-generator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node src/generate.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}

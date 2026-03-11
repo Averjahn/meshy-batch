@@ -1,0 +1,21 @@
+{
+  "batchSize": 5,
+  "aiModel": "nano-banana",
+  "aspectRatio": "1:1",
+  "outputDir": "output",
+  "promptSuffix": "object clearly visible, slightly angled or turned to show its shape (e.g. ring tilted), minimalist flat illustration, centered on plain light gray background, no gradients, no glow, no lighting effects, no additional objects or scene",
+  "prompts": [
+    { "id": "divan", "prompt": "Sofa, single object" },
+    { "id": "pizhama", "prompt": "Pajamas, single object" },
+    { "id": "hleb", "prompt": "Bread loaf, single object" },
+    { "id": "pylesos", "prompt": "Vacuum cleaner, single object" },
+    { "id": "belka", "prompt": "Squirrel, single animal" },
+    { "id": "kolco", "prompt": "Ring, single object" },
+    { "id": "vilka", "prompt": "Fork, single object" },
+    { "id": "morkov", "prompt": "Carrot, single object" },
+    { "id": "poezd", "prompt": "Train, single object" },
+    { "id": "sapogi", "prompt": "Boots, single object" },
+    { "id": "krysa", "prompt": "Rat, single animal" },
+    { "id": "nos", "prompt": "Nose, single detail" }
+  ]
+}
