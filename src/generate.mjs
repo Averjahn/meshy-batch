@@ -1,10 +1,11 @@
 #!/usr/bin/env node
-import "dotenv/config";
+import dotenv from "dotenv";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+dotenv.config({ path: path.join(__dirname, "..", ".env") });
 const MESHY_BASE = "https://api.meshy.ai";
 
 const apiKey = process.env.MESHY_API_KEY;
